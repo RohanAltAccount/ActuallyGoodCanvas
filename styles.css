@@ -1,0 +1,38 @@
+#flash-message-holder {
+  color: #000000;
+}
+
+#minimalistic-container {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f9f9fb;
+  min-height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+#minimalistic-container h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+#minimalistic-container p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+#mycourses-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+#coursecard {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
