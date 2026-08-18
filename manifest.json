@@ -2,10 +2,7 @@
   "manifest_version": 3,
   "name": "Actually Good Canvas",
   "version": "1.0",
-  "description": "What if Canvas was actually good? This makes Canvas not suck.",
-  "permissions": [
-    "activeTab"
-  ],
+  "description": "What if Canvas was actually good? Making Canvas not suck since 2026.",
   "content_scripts": [
     {
       "matches": [
@@ -13,9 +10,8 @@
         "https://canvas.*.edu/*"
       ],
       "js": ["actualstuff.js"],
-      "css": ["styles.css"]
+      "css": ["styles.css"],
+      "run_at": "document_start"
     }
-    
   ]
-  
 }
