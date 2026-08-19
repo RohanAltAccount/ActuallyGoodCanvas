@@ -25,7 +25,10 @@ if (isDashboard && !showNormalCanvas) {
 
 
 async function initCustomDashboard() {
-    try (const response = await fetch(chrome.runtime.getURL('custom_dashboard.html'))) {
+    
+    
+    try {
+        const response = await fetch(chrome.runtime.getURL('custom_dashboard.html'));
         const classData = await response.text();
         const myClasses = classData.slice(0, 5);
 
@@ -55,7 +58,7 @@ const dashboardHtml = `
       window.location.href = window.location.origin + window.location.pathname + '?default=true';
     });
 
-  } catch (error) {
+ } catch (error) {
     console.error("Failed to build clean dashboard:", error);
     const app = document.getElementById('application');
     if (app) app.style.setProperty('display', 'block', 'important');
