@@ -7,7 +7,7 @@ window.addEventListener('load', () => {
     }
 
 
-    console.log('Actually Good Canvas extension loaded');
+    console.log('Canvas is finally good');
 });
 
 const isDashboard = window.location.pathname === '/' || window.location.pathname === '/dashboard';
@@ -39,7 +39,7 @@ const dashboardHtml = `
           <button id="go-back-canvas-btn" class="back-btn">Go to Default Canvas</button>
         </div>
         <div class="courses-grid">
-          ${myFiveCourses.map(course => {
+          ${myClasses.map(course => {
             const grade = course.currentScore !== undefined ? `${Math.round(course.currentScore)}%` : 'N/A';
             return `
               <div class="course-card">
@@ -59,7 +59,7 @@ const dashboardHtml = `
     });
 
  } catch (error) {
-    console.error("Failed to build clean dashboard:", error);
+    console.error("Failed to build:", error);
     const app = document.getElementById('application');
     if (app) app.style.setProperty('display', 'block', 'important');
   }
